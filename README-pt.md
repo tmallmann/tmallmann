@@ -58,6 +58,37 @@ Meus interesses incluem:
 <table>
   <tr>
     <td width="800" valign="top">
+      <h3>🎬 Videou</h3>
+      <p>
+        Edite seus vídeos diretamente no navegador com ferramentas simples.
+      </p>
+      <ul>
+        <li>Cortar e redimensionar vídeos</li>
+        <li>Sobrepor múltiplos vídeos</li>
+        <li>Ajustar opacidade e volume</li>
+        <li>Pré-visualização</li>
+      </ul>
+      <p>
+        <code>Vercel</code>
+        <code>Next.js</code>
+        <code>React</code>
+        <code>TypeScript</code>
+        <code>Tailwind CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://videou.vercel.app/">Confira</a> | <a href="https://github.com/tmallmann/videou">Documentação</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/video.png" width="150">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="800" valign="top">
       <h3>💠 Cubing Lab</h3>
       <p>
         Domine o Cubo Mágico com algoritmos e ferramentas para a prática de speedcubing e resolução com os olhos vendados.
