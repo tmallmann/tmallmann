@@ -82,7 +82,7 @@ My interests include:
       </p>
     </td>
     <td width="250" align="center" valign="middle">
-      <img src="./assets/video.png" width="150">
+      <img src="./assets/videou.png" width="150">
     </td>
   </tr>
 </table>
