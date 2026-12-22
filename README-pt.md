@@ -26,16 +26,16 @@ Meus interesses incluem:
 
 <table>
   <tr>
-    <td width="800" valign="top">
-      <h3>🧠 Mind Academy</h3>
+    <td width= 800" valign="top">
+      <h3>📈 Graphite</h3>
       <p>
-        Um lugar onde você pode aperfeiçoar suas habilidades de memória através de eventos especializados.                                      
-      </p>        
+        Visualize suas funções matemáticas em 2D e 3D.
+      </p>
       <ul>
-        <li>9 eventos de memória</li>
-        <li>Customizável</li>
-        <li>Estatísticas dos treinos</li>
-        <li>Design responsivo</li>
+        <li>Valores dos eixos customizáveis</li>
+        <li>Cores das funções customizáveis</li>
+        <li>Visualização em 2D e 3D</li>
+        <li>Exportação de imagem</li>
       </ul>
       <p>        
         <code>Vercel</code>
@@ -46,11 +46,11 @@ Meus interesses incluem:
       </p>
       <p>
         <strong>Links:</strong>
-        <a href="https://mindacademy.vercel.app/">Confira</a> | <a href="https://github.com/tmallmann/v0-memory">Documentação</a>
+        <a href="https://graphite-seven.vercel.app/">Confira</a> | <a href="https://github.com/tmallmann/graphite">Documentação</a>
       </p>
     </td>
     <td width="250" align="center" valign="middle">
-      <img src="./assets/mindacademy.png" width="150">
+      <img src="./assets/graphite.png" width="150">
     </td>
   </tr>
 </table>
@@ -82,6 +82,65 @@ Meus interesses incluem:
     </td>
     <td width="250" align="center" valign="middle">
       <img src="./assets/video.png" width="150">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width= 800" valign="top">
+      <h3>📅 Planner</h3>
+      <p>
+        Tenha uma visão clara da sua rotina e mantenha tudo organizado em um só lugar.
+      </p>
+      <ul>
+        <li>Calendário moderno e minimalista</li>
+        <li>Criação e gerenciamento de eventos</li>
+        <li>Definição de horários e compromissos</li>
+        <li>Suporte para mobile</li>
+      </ul>
+        <code>HTML</code>
+        <code>Java Script</code>
+        <code>CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://tmallmann.github.io/planner/">Confira</a> | <a href="https://github.com/tmallmann/planner">Documentação</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/planner.png" width="150">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="800" valign="top">
+      <h3>🧠 Mind Academy</h3>
+      <p>
+        Um lugar onde você pode aperfeiçoar suas habilidades de memória através de eventos especializados.                                      
+      </p>        
+      <ul>
+        <li>9 eventos de memória</li>
+        <li>Customizável</li>
+        <li>Estatísticas dos treinos</li>
+        <li>Design responsivo</li>
+      </ul>
+      <p>        
+        <code>Vercel</code>
+        <code>Next.js</code>
+        <code>React</code>
+        <code>TypeScript</code>
+        <code>Tailwind CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://mindacademy.vercel.app/">Confira</a> | <a href="https://github.com/tmallmann/v0-memory">Documentação</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/mindacademy.png" width="150">
     </td>
   </tr>
 </table>
@@ -147,34 +206,6 @@ Meus interesses incluem:
 
 <table>
   <tr>
-    <td width= 800" valign="top">
-      <h3>🏳️ Flags</h3>
-      <p>
-        Um jogo educativo para testar e aprimorar seus conhecimentos sobre as bandeiras dos países.
-      </p>
-      <ul>
-        <li>195 países</li>
-        <li>Sistema de pontuação</li>
-        <li>3 níveis de dificuldade</li>
-        <li>Recorde e progresso</li>
-      </ul>
-        <code>HTML</code>
-        <code>Java Script</code>
-        <code>CSS</code>
-      </p>
-      <p>
-        <strong>Links:</strong>
-        <a href="https://tmallmann.github.io/flags/">Confira</a> | <a href="https://github.com/tmallmann/flags">Documentação</a>
-      </p>
-    </td>
-    <td width="250" align="center" valign="middle">
-      <img src="./assets/flags.png" width="150">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td width="800" valign="top">
       <h3>🧩 Tiles Puzzl.</h3>
       <p>
@@ -229,15 +260,15 @@ Meus interesses incluem:
 <table>
   <tr>
     <td width= 800" valign="top">
-      <h3>📅 Planner</h3>
+      <h3>🏳️ Flags</h3>
       <p>
-        Tenha uma visão clara da sua rotina e mantenha tudo organizado em um só lugar.
+        Um jogo educativo para testar e aprimorar seus conhecimentos sobre as bandeiras dos países.
       </p>
       <ul>
-        <li>Calendário moderno e minimalista</li>
-        <li>Criação e gerenciamento de eventos</li>
-        <li>Definição de horários e compromissos</li>
-        <li>Suporte para mobile</li>
+        <li>195 países</li>
+        <li>Sistema de pontuação</li>
+        <li>3 níveis de dificuldade</li>
+        <li>Recorde e progresso</li>
       </ul>
         <code>HTML</code>
         <code>Java Script</code>
@@ -245,44 +276,12 @@ Meus interesses incluem:
       </p>
       <p>
         <strong>Links:</strong>
-        <a href="https://tmallmann.github.io/planner/">Confira</a> | <a href="https://github.com/tmallmann/planner">Documentação</a>
+        <a href="https://tmallmann.github.io/flags/">Confira</a> | <a href="https://github.com/tmallmann/flags">Documentação</a>
       </p>
     </td>
     <td width="250" align="center" valign="middle">
-      <img src="./assets/planner.png" width="150">
+      <img src="./assets/flags.png" width="150">
     </td>
   </tr>
 </table>
-
-<table>
-  <tr>
-    <td width= 800" valign="top">
-      <h3>📈 Graphite</h3>
-      <p>
-        Visualize suas funções matemáticas em 2D e 3D.
-      </p>
-      <ul>
-        <li>Valores dos eixos customizáveis</li>
-        <li>Cores das funções customizáveis</li>
-        <li>Visualização em 2D e 3D</li>
-        <li>Exportação de imagem</li>
-      </ul>
-      <p>        
-        <code>Vercel</code>
-        <code>Next.js</code>
-        <code>React</code>
-        <code>TypeScript</code>
-        <code>Tailwind CSS</code>
-      </p>
-      <p>
-        <strong>Links:</strong>
-        <a href="https://graphite-seven.vercel.app/">Confira</a> | <a href="https://github.com/tmallmann/graphite">Documentação</a>
-      </p>
-    </td>
-    <td width="250" align="center" valign="middle">
-      <img src="./assets/graphite.png" width="150">
-    </td>
-  </tr>
-</table>
-
 <br>
