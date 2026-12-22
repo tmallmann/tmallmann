@@ -60,13 +60,12 @@ My interests include:
     <td width="800" valign="top">
       <h3>🎬 Videou</h3>
       <p>
-        Edit your videos directly in the browser with powerful and intuitive editing tools.
+        Edit your videos directly in the browser with simple editing tools.
       </p>
       <ul>
-        <li>Cut and trim videos</li>
-        <li>Resize and overlay multiple videos</li>
-        <li>Adjust video opacity and volume</li>
-        <li>Import and export videos</li>
+        <li>Cut and resize videos</li>
+        <li>Overlay multiple videos</li>
+        <li>Adjust opacity and volume</li>
         <li>Video preview</li>
       </ul>
       <p>
