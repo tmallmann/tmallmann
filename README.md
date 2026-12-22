@@ -13,7 +13,7 @@ Here you will find software development projects focused on task automation, mem
 I'm a Control and Automation Engineer and I enjoy learning new technologies and turning ideas into real-world projects.
 
 My interests include:
-- 🤖 Automation
+- 🤖 Task Automation
 - 👨🏻‍💻 Programming
 - 🎯 Computer Vision
 - 🌌 Astronomy
@@ -23,6 +23,97 @@ My interests include:
 <br>
 
 ## 🚀 Projects
+
+<table>
+  <tr>
+    <td width= 800" valign="top">
+      <h3>📈 Graphite</h3>
+      <p>
+        Visualize your mathematical equations in 2D and 3D.
+      </p>
+      <ul>
+        <li>Customizable axis values</li>
+        <li>Customizable functions colors</li>
+        <li>2D and 3D visualizations</li>
+        <li>Export image</li>
+      </ul>
+      <p>        
+        <code>Vercel</code>
+        <code>Next.js</code>
+        <code>React</code>
+        <code>TypeScript</code>
+        <code>Tailwind CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://graphite-seven.vercel.app/">Check it out</a> | <a href="https://github.com/tmallmann/graphite">Documentation</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/graphite.png" width="150">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="800" valign="top">
+      <h3>🎬 Videou</h3>
+      <p>
+        Edit your videos directly in the browser with powerful and intuitive editing tools.
+      </p>
+      <ul>
+        <li>Cut and trim videos</li>
+        <li>Resize and overlay multiple videos</li>
+        <li>Adjust video opacity and volume</li>
+        <li>Import and export videos</li>
+        <li>Video preview</li>
+      </ul>
+      <p>
+        <code>Vercel</code>
+        <code>Next.js</code>
+        <code>React</code>
+        <code>TypeScript</code>
+        <code>Tailwind CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://videou.vercel.app/">Check it out</a> | <a href="https://github.com/tmallmann/videou">Documentation</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/videou.png" width="150">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width= 800" valign="top">
+      <h3>📅 Planner</h3>
+      <p>
+        Get a clear view of your routine and keep everything organized in one place.
+      </p>
+      <ul>
+        <li>Modern and minimalist calendar</li>
+        <li>Event creation and management</li>
+        <li>Scheduling and setting appointments</li>
+        <li>Mobile support</li>
+      </ul>
+        <code>HTML</code>
+        <code>Java Script</code>
+        <code>CSS</code>
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://tmallmann.github.io/planner/">Check it out</a> | <a href="https://github.com/tmallmann/planner">Documentation</a>
+      </p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="./assets/planner.png" width="150">
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -118,34 +209,6 @@ My interests include:
 <table>
   <tr>
     <td width= 800" valign="top">
-      <h3>🏳️ Flags</h3>
-      <p>
-        An educational game to test and improve your knowledge of countries' flags.
-      </p>
-      <ul>
-        <li>195 countries</li>
-        <li>Scoring system</li>
-        <li>3 difficulty levels</li>
-        <li>Record and progress</li>
-      </ul>
-        <code>HTML</code>
-        <code>Java Script</code>
-        <code>CSS</code>
-      </p>
-      <p>
-        <strong>Links:</strong>
-        <a href="https://tmallmann.github.io/flags/">Check it out</a> | <a href="https://github.com/tmallmann/flags">Documentation</a>
-      </p>
-    </td>
-    <td width="250" align="center" valign="middle">
-      <img src="./assets/flags.png" width="150">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width= 800" valign="top">
       <h3>🧩 Tiles Puzzl.</h3>
       <p>
         The classic 15-tiles sliding puzzle that challenges you to place the tiles in the correct sequence.
@@ -199,15 +262,15 @@ My interests include:
 <table>
   <tr>
     <td width= 800" valign="top">
-      <h3>📅 Planner</h3>
+      <h3>🏳️ Flags</h3>
       <p>
-        Get a clear view of your routine and keep everything organized in one place.
+        An educational game to test and improve your knowledge of countries' flags.
       </p>
       <ul>
-        <li>Modern and minimalist calendar</li>
-        <li>Event creation and management</li>
-        <li>Scheduling and setting appointments</li>
-        <li>Mobile support</li>
+        <li>195 countries</li>
+        <li>Scoring system</li>
+        <li>3 difficulty levels</li>
+        <li>Record and progress</li>
       </ul>
         <code>HTML</code>
         <code>Java Script</code>
@@ -215,42 +278,11 @@ My interests include:
       </p>
       <p>
         <strong>Links:</strong>
-        <a href="https://tmallmann.github.io/planner/">Check it out</a> | <a href="https://github.com/tmallmann/planner">Documentation</a>
+        <a href="https://tmallmann.github.io/flags/">Check it out</a> | <a href="https://github.com/tmallmann/flags">Documentation</a>
       </p>
     </td>
     <td width="250" align="center" valign="middle">
-      <img src="./assets/planner.png" width="150">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width= 800" valign="top">
-      <h3>📈 Graphite</h3>
-      <p>
-        Visualize your mathematical equations in 2D and 3D.
-      </p>
-      <ul>
-        <li>Customizable axis values</li>
-        <li>Customizable functions colors</li>
-        <li>2D and 3D visualizations</li>
-        <li>Export image</li>
-      </ul>
-      <p>        
-        <code>Vercel</code>
-        <code>Next.js</code>
-        <code>React</code>
-        <code>TypeScript</code>
-        <code>Tailwind CSS</code>
-      </p>
-      <p>
-        <strong>Links:</strong>
-        <a href="https://graphite-seven.vercel.app/">Check it out</a> | <a href="https://github.com/tmallmann/graphite">Documentation</a>
-      </p>
-    </td>
-    <td width="250" align="center" valign="middle">
-      <img src="./assets/graphite.png" width="150">
+      <img src="./assets/flags.png" width="150">
     </td>
   </tr>
 </table>
